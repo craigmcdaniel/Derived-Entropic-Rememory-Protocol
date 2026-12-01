@@ -1178,3 +1178,16 @@ User supplied replacement private archive `bank(1).zip`. Compared against origin
 5. Preserve original observed output and code/commit provenance; file an implementation fix in the weather repository only after testing. Do not silently overwrite evidence.
 
 **Classification:** Confirmed nonzero shutdown result; cause **probable/unverified**; fix **proposed/not implemented**. **Status:** OPEN — release-readiness blocker pending graceful shutdown verification and installer test.
+
+
+## 2026-12-01 — Horizontal R&D: Observation, orchestration and artifact lifecycle
+
+**Status:** Proposed research; integration and experimental results not yet verified. User priority is coursework first, then interview preparation. Target demonstration December 7, 2026.
+
+- User proposes a reusable read-only environmental snapshot pipeline: tablet chat → authorized remote worker → approved reporting script → Node-RED reporting flow → CSV and JSON → human-readable results. Use existing components rather than building a new framework. Include correlation IDs, timestamps, provenance, independent heartbeat, least privilege and audit records. Test remote round trip and prepare sanitized offline fallback.
+- Separate lightweight API context/index from durable evidence files. Local deterministic workers collect, parse, normalize and compare artifacts; local models summarize; cloud GPT orchestrates exceptions and higher-level decisions. Use shared artifact IDs, hashes and freshness metadata. Scheduled dispatch against a mutable authorized task register is a hypothesis; unattended connector support remains unverified.
+- Reuse existing Ernest–Vern / knowwhatimean clarification relationship for targeted evidence inquiries when context is insufficient; reconcile canonical design before implementation. Localized native-language workers (Ernesto/Vernon and other locales) are a playful research extension, not a replacement. Test whether language diversity improves ambiguity resolution while controlling for model and translation effects.
+- Original baseline hypothesis: persistent multi-source observation, temporal alignment, baseline formation, prediction, deviation detection and evidence-backed reconstruction. Distinguish probable reconstruction from complete reality; snapshots miss intervening events. Evaluate with controlled changes and independent ground truth.
+- Artifact lifecycle: acquisition, ingestion, parsing, reporting, indexing, recall, reflection, re-indexing, retention and recovery. Evaluate existing artifact catalog software before building: ResourceSpace, Flowcept, ClearML, Omeka S, Keepstack (candidate capabilities and maturity unverified). Compare tablet UX, human-readable 640×640 previews, generated flowcharts, provenance, search, API, licensing and maintenance.
+- Tiered retention: hot telemetry, compressed local archives, encrypted off-site copies within existing quotas; distinguish analytical exports from restorable backups and verify recovery before expiration. Keep private telemetry, credentials and screenshots out of public Git.
+- Interview scope: one verified observation cycle, not the entire research architecture. Clearly distinguish operational components, prototype integrations and hypotheses. No implementation claimed by this entry.
