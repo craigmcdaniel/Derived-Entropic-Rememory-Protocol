@@ -506,3 +506,37 @@ This hypothesis needs stakeholder interviews, a records inventory, procurement/l
 - CISA, [Cross-Sector Cybersecurity Performance Goals](https://www.cisa.gov/cross-sector-cybersecurity-performance-goals): outcome-oriented practices for IT and OT resilience.
 
 **Working name:** DERP Municipal Continuity — *Preserve the State. Verify the Recovery. Leave Control to the Operators.*
+
+---
+
+## Addendum E — STAINS: portable on-site business continuity
+
+**Captured:** 2026-12-06
+**Official project name:** STAINS — Service Transition and Infrastructure Normalization System.
+**Status:** Research kickoff; proposed, not deployed or benchmarked.
+
+STAINS extends the original portable access architecture to on-site execution: mobile ZBook-class compute hosting authorized replicas or compatible emulations of selected business services. Minimum viable operations include front of house, POS, networking, databases, terminal services and separately engineered independent power generation.
+
+### Design
+- Inventory critical workflows, dependencies, owners, licensing and authorized offline operations. Package isolated versioned service images, consistent snapshots, protected backups, local networking and identity. Never blindly clone compromised systems.
+- Journal offline transactions with unique IDs, durable acknowledgments and explicit conflict handling. Fence competing writers and require authorized promotion/failback. Real payments require vendor-approved capabilities and PCI DSS review.
+- Provide battery/UPS and professionally engineered generator options sized to measured critical loads, with safe transfer, ventilation and applicable codes. No full-site power guarantee.
+- Preserve customer isolation, encryption, least privilege and recoverable keys.
+- Proposed BRICK (Background Randomized Inspection of Commands and Knowledge): sample provenance, integrity, progress and downstream acknowledgments every configurable N events; independent time-based watchdog detects silence. Read-only by default. Grafana-compatible evidence reporting.
+- Preserve diagnostics before disruptive remediation where feasible. Service owners validate functionality; security owners assess security concerns; business owners approve continuity arrangements and failback.
+
+### STAINS-POC-001
+Use a portable ZBook or equivalent edge host and separate simulated primary environment. Synthetic orders and inventory only. Establish baseline, disconnect primary connectivity, activate local order/database/terminal services, create transactions, inject duplicate delivery and conflicting upstream edits, reconnect and reconcile. Repeat with controlled interruption of disposable edge workload.
+
+Acceptance: authorized access, durable local journal, no duplicate accepted transactions, explicit conflicts, reconciled counts and business invariants, approved failback, recorded recovery duration and recovery point, errors and operator actions. Record untested checks. No promised RTO/RPO or SLA.
+
+### Backlog
+1. Define service manifest and isolated topology.
+2. Build synthetic order/inventory fixture and idempotent reconciliation.
+3. Add terminal access, local networking and dependency checks.
+4. Implement BRICK checkpoint and independent watchdog; test silence and malformed events.
+5. Execute repeatable recovery exercise and archive evidence.
+6. Meter protected IT loads; evaluate certified power equipment with qualified personnel.
+7. Evaluate vendor-approved POS, licensing, security, customer authorization and economics before any real pilot.
+
+The original concept and addenda remain historical lineage. Portable Points of Truth — Continuity as a Service remains the subtitle. No real customer or institutional data is included.
